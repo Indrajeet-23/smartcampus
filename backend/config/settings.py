@@ -13,7 +13,7 @@ ALLOWED_HOSTS = [
     x.strip()
     for x in os.getenv(
         "ALLOWED_HOSTS",
-        "127.0.0.1,localhost"
+        "127.0.0.1,localhost,smartcampus-osj8.onrender.com"
     ).split(",")
 ]
 
